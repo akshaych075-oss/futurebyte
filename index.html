@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FutureByte - Daily AI Insight</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+}
+
+.container {
+    max-width: 600px;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.tagline {
+    color: #00f7ff;
+    margin-bottom: 30px;
+}
+
+.stat-box {
+    background: rgba(255,255,255,0.1);
+    padding: 30px;
+    border-radius: 15px;
+    font-size: 22px;
+    line-height: 1.6;
+    backdrop-filter: blur(10px);
+}
+
+.source {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #ccc;
+}
+
+footer {
+    position: absolute;
+    bottom: 20px;
+    font-size: 12px;
+    color: #aaa;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>FutureByte</h1>
+    <div class="tagline">One Powerful AI Insight. Every Day.</div>
+
+    <div class="stat-box" id="dailyStat"></div>
+    <div class="source" id="source"></div>
+</div>
+
+<footer>
+    Built for curious minds • 2026
+</footer>
+
+<script>
+const stats = [
+    {
+        text: "Over 80% of enterprises are expected to use AI APIs or models in production by 2026.",
+        source: "Industry AI Adoption Reports"
+    },
+    {
+        text: "AI-powered automation can reduce operational costs by up to 30% in service industries.",
+        source: "McKinsey Global Institute"
+    },
+    {
+        text: "The global AI market is projected to exceed $1 trillion before 2030.",
+        source: "Market Research Forecasts"
+    },
+    {
+        text: "Generative AI tools can increase developer productivity by 20–40%.",
+        source: "Tech Productivity Studies"
+    }
+];
+
+const today = new Date().getDate();
+const index = today % stats.length;
+
+document.getElementById("dailyStat").innerText = stats[index].text;
+document.getElementById("source").innerText = "Source: " + stats[index].source;
+</script>
+
+</body>
+</html>
